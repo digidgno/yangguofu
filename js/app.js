@@ -17,7 +17,7 @@ function render(){
  const q=$("searchInput").value.trim().toLowerCase();
  const list=ingredients.filter(x=>(activeCategory==="all"||x.category===activeCategory)&&(!q||x.name.toLowerCase().includes(q)));
  $("ingredientGrid").innerHTML=list.map(x=>{const n=quantities[x.id]||0;return `<article class="ingredient-card">
- <div class="food-visual" aria-hidden="true">${x.emoji}</div><div class="ingredient-name">${x.name}</div>
+ <div class="food-visual"><img src="${x.image}" alt="${x.name}" loading="lazy" onerror="this.style.display='none';this.parentElement.textContent='${x.emoji}'"></div><div class="ingredient-name">${x.name}</div>
  <div class="ingredient-meta">1${x.unitLabel}・約${x.weightPerUnit}g</div>
  <div class="quantity-control"><button class="stepper" data-id="${x.id}" data-delta="-1" aria-label="${x.name}を減らす">−</button><span class="qty">${n}</span><button class="stepper plus" data-id="${x.id}" data-delta="1" aria-label="${x.name}を増やす">＋</button></div></article>`}).join("");
  $("ingredientGrid").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.id;quantities[id]=Math.max(0,(quantities[id]||0)+Number(b.dataset.delta));if(!quantities[id])delete quantities[id];render();updateSummary();}));

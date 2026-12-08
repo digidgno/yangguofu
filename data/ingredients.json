@@ -7,7 +7,7 @@
     "weightPerUnit": 8,
     "emoji": "🥬",
     "weightState": "戻し・加熱後の目安",
-    "image": null,
+    "image": "images/komatsuna.webp",
     "enabled": true
   },
   {
@@ -18,7 +18,7 @@
     "weightPerUnit": 15,
     "emoji": "🥬",
     "weightState": "葉の大きさにより変動",
-    "image": null,
+    "image": "images/hakusai.webp",
     "enabled": true
   },
   {
@@ -29,7 +29,7 @@
     "weightPerUnit": 8,
     "emoji": "🥬",
     "weightState": "生の状態の目安",
-    "image": null,
+    "image": "images/lettuce.webp",
     "enabled": true
   },
   {
@@ -40,7 +40,7 @@
     "weightPerUnit": 12,
     "emoji": "🥬",
     "weightState": "葉の大きさにより変動",
-    "image": null,
+    "image": "images/qing_geng_cai.webp",
     "enabled": true
   },
   {
@@ -51,7 +51,7 @@
     "weightPerUnit": 15,
     "emoji": "🥦",
     "weightState": "小房1個",
-    "image": null,
+    "image": "images/broccoli.webp",
     "enabled": true
   },
   {
@@ -62,7 +62,7 @@
     "weightPerUnit": 15,
     "emoji": "🥦",
     "weightState": "小房1個",
-    "image": null,
+    "image": "images/cauliflower.webp",
     "enabled": true
   },
   {
@@ -73,7 +73,7 @@
     "weightPerUnit": 12,
     "emoji": "🥔",
     "weightState": "スライス1枚",
-    "image": null,
+    "image": "images/potato.webp",
     "enabled": true
   },
   {
@@ -84,7 +84,7 @@
     "weightPerUnit": 10,
     "emoji": "🪷",
     "weightState": "スライス1枚",
-    "image": null,
+    "image": "images/lotus_root.webp",
     "enabled": true
   },
   {
@@ -95,7 +95,7 @@
     "weightPerUnit": 15,
     "emoji": "🍅",
     "weightState": "カット片1個",
-    "image": null,
+    "image": "images/tomato.webp",
     "enabled": true
   },
   {
@@ -106,7 +106,7 @@
     "weightPerUnit": 20,
     "emoji": "🌽",
     "weightState": "輪切り1切れ",
-    "image": null,
+    "image": "images/corn.webp",
     "enabled": true
   },
   {
@@ -117,7 +117,7 @@
     "weightPerUnit": 12,
     "emoji": "🥩",
     "weightState": "薄切り1枚",
-    "image": null,
+    "image": "images/pork_belly.webp",
     "enabled": true
   },
   {
@@ -128,7 +128,7 @@
     "weightPerUnit": 10,
     "emoji": "🥩",
     "weightState": "薄切り1枚",
-    "image": null,
+    "image": "images/beef.webp",
     "enabled": true
   },
   {
@@ -139,7 +139,7 @@
     "weightPerUnit": 10,
     "emoji": "🥩",
     "weightState": "薄切り1枚",
-    "image": null,
+    "image": "images/lamb.webp",
     "enabled": true
   },
   {
@@ -150,7 +150,7 @@
     "weightPerUnit": 12,
     "emoji": "🍗",
     "weightState": "薄切り1枚",
-    "image": null,
+    "image": "images/chicken.webp",
     "enabled": true
   },
   {
@@ -161,7 +161,7 @@
     "weightPerUnit": 15,
     "emoji": "🥓",
     "weightState": "スライス1枚",
-    "image": null,
+    "image": "images/luncheon_meat.webp",
     "enabled": true
   },
   {
@@ -172,7 +172,7 @@
     "weightPerUnit": 20,
     "emoji": "🍡",
     "weightState": "1個",
-    "image": null,
+    "image": "images/meatball.webp",
     "enabled": true
   },
   {
@@ -183,7 +183,7 @@
     "weightPerUnit": 20,
     "emoji": "🍥",
     "weightState": "1個",
-    "image": null,
+    "image": "images/fish_ball.webp",
     "enabled": true
   },
   {
@@ -194,7 +194,7 @@
     "weightPerUnit": 22,
     "emoji": "🍡",
     "weightState": "1個",
-    "image": null,
+    "image": "images/roe_fish_ball.webp",
     "enabled": true
   },
   {
@@ -205,7 +205,7 @@
     "weightPerUnit": 20,
     "emoji": "🦀",
     "weightState": "1個",
-    "image": null,
+    "image": "images/crab_ball.webp",
     "enabled": true
   },
   {
@@ -216,7 +216,7 @@
     "weightPerUnit": 15,
     "emoji": "◻️",
     "weightState": "1個",
-    "image": null,
+    "image": "images/fish_tofu.webp",
     "enabled": true
   },
   {
@@ -227,7 +227,7 @@
     "weightPerUnit": 20,
     "emoji": "🍤",
     "weightState": "1個",
-    "image": null,
+    "image": "images/shrimp_ball.webp",
     "enabled": true
   },
   {
@@ -238,7 +238,7 @@
     "weightPerUnit": 20,
     "emoji": "🌭",
     "weightState": "1本",
-    "image": null,
+    "image": "images/sausage.webp",
     "enabled": true
   },
   {
@@ -249,7 +249,7 @@
     "weightPerUnit": 15,
     "emoji": "🟨",
     "weightState": "1個",
-    "image": null,
+    "image": "images/fried_tofu_puff.webp",
     "enabled": true
   },
   {
@@ -260,7 +260,7 @@
     "weightPerUnit": 50,
     "emoji": "🥚",
     "weightState": "殻をむいた1個",
-    "image": null,
+    "image": "images/boiled_egg.webp",
     "enabled": true
   },
   {
@@ -271,7 +271,7 @@
     "weightPerUnit": 10,
     "emoji": "🥚",
     "weightState": "1個",
-    "image": null,
+    "image": "images/quail_egg.webp",
     "enabled": true
   },
   {
@@ -282,7 +282,7 @@
     "weightPerUnit": 20,
     "emoji": "⬜",
     "weightState": "一口大1個",
-    "image": null,
+    "image": "images/tofu.webp",
     "enabled": true
   },
   {
@@ -293,7 +293,7 @@
     "weightPerUnit": 10,
     "emoji": "🟨",
     "weightState": "戻した状態の1枚",
-    "image": null,
+    "image": "images/yuba.webp",
     "enabled": true
   },
   {
@@ -304,7 +304,7 @@
     "weightPerUnit": 10,
     "emoji": "🟨",
     "weightState": "戻した状態の1枚",
-    "image": null,
+    "image": "images/dried_tofu.webp",
     "enabled": true
   },
   {
@@ -315,7 +315,7 @@
     "weightPerUnit": 15,
     "emoji": "〰️",
     "weightState": "1個",
-    "image": null,
+    "image": "images/konjac_knot.webp",
     "enabled": true
   },
   {
@@ -326,7 +326,7 @@
     "weightPerUnit": 40,
     "emoji": "🍜",
     "weightState": "水戻し後の一掴み",
-    "image": null,
+    "image": "images/sweet_potato_vermicelli.webp",
     "enabled": true
   },
   {
@@ -337,7 +337,7 @@
     "weightPerUnit": 50,
     "emoji": "🍜",
     "weightState": "水戻し後の一掴み",
-    "image": null,
+    "image": "images/thick_vermicelli.webp",
     "enabled": true
   },
   {
@@ -348,7 +348,7 @@
     "weightPerUnit": 50,
     "emoji": "🍜",
     "weightState": "茹で上がりの一掴み",
-    "image": null,
+    "image": "images/rice_noodles.webp",
     "enabled": true
   },
   {
@@ -359,7 +359,7 @@
     "weightPerUnit": 30,
     "emoji": "🍄",
     "weightState": "加熱後の一掴み",
-    "image": null,
+    "image": "images/enoki.webp",
     "enabled": true
   },
   {
@@ -370,7 +370,7 @@
     "weightPerUnit": 25,
     "emoji": "🍄",
     "weightState": "水戻し後の一掴み",
-    "image": null,
+    "image": "images/wood_ear_mushroom.webp",
     "enabled": true
   },
   {
@@ -381,7 +381,7 @@
     "weightPerUnit": 30,
     "emoji": "🍄",
     "weightState": "加熱後の一掴み",
-    "image": null,
+    "image": "images/shimeji.webp",
     "enabled": true
   },
   {
@@ -392,7 +392,7 @@
     "weightPerUnit": 15,
     "emoji": "🍄",
     "weightState": "戻した状態の1個",
-    "image": null,
+    "image": "images/shiitake.webp",
     "enabled": true
   }
 ]
