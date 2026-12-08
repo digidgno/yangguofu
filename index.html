@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a52a20">
+<title>麻辣湯シミュレーター</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brandmark">麻</div>
+  <div><div class="eyebrow">MALATANG BUILDER</div><h1>麻辣湯シミュレーター</h1></div>
+  <button id="resetBtn" class="text-button">リセット</button>
+</header>
+<main class="layout">
+  <section class="main-column">
+    <div class="intro">
+      <p class="eyebrow">BUILD YOUR BOWL</p>
+      <h2>好きな具材を選んで、<br>重さと予算をチェック。</h2>
+      <p>具材を追加すると、推定重量と料金がリアルタイムで更新されます。</p>
+    </div>
+    <section class="settings panel">
+      <div class="section-heading"><div><span class="eyebrow">SHOP SETTINGS</span><h3>店舗・料金設定</h3></div><span class="tag">初期設定</span></div>
+      <div class="settings-grid">
+        <label>価格（100gあたり・円）<input id="priceInput" type="number" min="1" step="10" value="400"></label>
+        <label>最低注文金額（円）<input id="minimumInput" type="number" min="0" step="50" value="0"></label>
+      </div>
+      <label class="check-row"><input type="checkbox" id="freeNoodleToggle"> 条件を満たすと無料麺が付く</label>
+      <div class="settings-grid hidden" id="noodleSettings">
+        <label>適用条件（金額・円）<input id="noodleCondition" type="number" min="0" value="1000"></label>
+        <label>無料麺の重量（g）<input id="noodleWeight" type="number" min="0" value="80"></label>
+      </div>
+      <p class="fineprint">400円／100gは初期の仮設定です。店舗・時期により価格やサービス条件が異なる場合があります。</p>
+    </section>
+    <section class="ingredients-section">
+      <div class="section-heading"><div><span class="eyebrow">INGREDIENTS</span><h3>具材を選ぶ</h3></div><span id="itemCount" class="muted">0種類選択中</span></div>
+      <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="具材名で検索"></div>
+      <nav id="categoryTabs" class="tabs" aria-label="具材カテゴリー">
+        <button class="tab active" data-cat="all">すべて</button>
+        <button class="tab" data-cat="vegetable">野菜</button>
+        <button class="tab" data-cat="meat">肉</button>
+        <button class="tab" data-cat="ball">団子・練り物</button>
+        <button class="tab" data-cat="egg_tofu">卵・豆腐</button>
+        <button class="tab" data-cat="noodle_mushroom">麺・きのこ</button>
+      </nav>
+      <div id="ingredientGrid" class="ingredient-grid"></div>
+    </section>
+  </section>
+  <aside class="summary panel">
+    <div class="summary-title"><div><span class="eyebrow">YOUR MALATANG</span><h3>現在の組み合わせ</h3></div><span class="bowl-icon">🥣</span></div>
+    <div class="totals">
+      <div><span>推定具材重量</span><strong id="ingredientWeight">0<small>g</small></strong></div>
+      <div class="price-total"><span>推定料金</span><strong id="priceTotal">¥0</strong></div>
+    </div>
+    <div class="weight-breakdown">
+      <div><span>課金対象重量</span><b id="chargedWeight">0g</b></div>
+      <div><span>無料麺重量</span><b id="freeNoodleWeight">0g</b></div>
+      <div><span>食べる総重量（推定）</span><b id="totalWeight">0g</b></div>
+    </div>
+    <div class="selected-heading"><h4>選択した具材</h4><button id="clearBtn" class="text-button small">すべて削除</button></div>
+    <div id="selectedList" class="selected-list"><p class="empty">まだ具材が選択されていません。</p></div>
+    <div class="save-row">
+      <input id="favoriteName" type="text" placeholder="組み合わせの名前">
+      <button id="saveBtn" class="primary-button">保存</button>
+    </div>
+    <div class="favorites"><h4>お気に入り</h4><div id="favoritesList"><p class="empty">保存した組み合わせはここに表示されます。</p></div></div>
+    <p class="disclaimer">※重量・金額は推定値です。実際の計量結果、店舗の料金・端数処理とは異なる場合があります。</p>
+  </aside>
+</main>
+<footer>麻辣湯シミュレーター <span>Unofficial fan-made tool</span></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
